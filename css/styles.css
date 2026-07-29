@@ -70,16 +70,25 @@ aside{
     float: left;
 }
 
-.education-container {
-    background-color: #e0e0e0;
+.education-card {
+    background-color: #f4f4f4;
     /* světle šedé pozadí pro sekci vzdělání */
     padding: 0px;
     margin-top: 20px;
     border-radius: 5px;
     /* zaoblení rohů */
+    display: flex;
+    /* umožní rozložení na 2 sloupce */
+    gap: 20px;
 }
 
 .education-details {
     padding: 10px;
     /* přidá padding uvnitř detailů vzdělání */
+    flex: 1;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+}
+.education-description {
+    flex: 2;
 }
