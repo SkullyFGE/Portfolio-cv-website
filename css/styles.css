@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0; /* přidá padding nahoře a dole */
+    text-align: center; /* zarovnání textu na střed */
+}
+
+nav ul {
+    list-style: none; /* odstraní odrážky */
+    padding: 0;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none; /* odstraní podtržení */
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+main {
+    padding: 20px;
+    max-width: 75%; /* omezení šířky hlavního obsahu */
+    margin: 0 auto; /* centrování hlavního obsahu */
+    background-color: #f4f4f4; /* světle šedé pozadí pro hlavní obsah */
+}
+
+footer {
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 5px 0;
+}
