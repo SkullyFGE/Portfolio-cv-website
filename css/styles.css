@@ -1,94 +1,99 @@
-* {
+/* CSS VARIABLES */
+:root {
+    /* COLORS */
+    --primary-color: #2563eb;
+
+    --pimary-menu-color: #f8fafc;
+    --primary-hover-color: #163a9e;
+
+    --background-color: #f8fafc;
+
+    --text: #1c1a1a;
+    --text-secondary: #232425;
+
+    /* FONT FAMILY */
+    --font-family-main: "google-sans", sans-serif, system-ui, -apple-system;
+
+    /* SPACING AND RADIUS */
+    --spacing-small: 0.5rem;   /* 8px */
+    --spacing-medium: 1rem;     /* 16px */
+    --spacing-large: 2rem;     /* 32px */
+    --radius-medium: 0.375rem;  /* 6px */
+}
+
+/* CSS RESET AND BASIC STYLES */
+*,
+*::before,
+*::after {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f4f4f4;
+    font-family: var(--font-family-main);
+    background-color: var(--background-color);
+    color: var(--text);
+    line-height: 1.6;
+    padding: var(--spacing-medium);
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-medium);
+}
+
+/* LAYOUT */
 header {
-    background-color: #333;
-    color: #fff;
-    padding: 20px 0;
-    /* přidá padding nahoře a dole */
-    text-align: center;
-    /* zarovnání textu na střed */
-}
-
-nav ul {
-    list-style: none;
-    /* odstraní odrážky */
-    padding: 0;
-    margin: 10px 0;
-    display: flex;
-    justify-content: center;
-}
-
-nav a {
-    color: #fff;
-    text-decoration: none;
-    /* odstraní podtržení */
-    padding: 10px 20px;
-    transition: background-color 0.3s;
-}
-
-nav a:hover {
-    background-color: #555;
+    padding-block: var(--spacing-large);
 }
 
 main {
-    padding: 20px;
-    max-width: 75%;
-    /* omezení šířky hlavního obsahu */
-    margin: 0 auto;
-    /* centrování hlavního obsahu */
-    background-color: #f4f4f4;
-    /* světle šedé pozadí pro hlavní obsah */
+    padding-block: var(--spacing-large);
 }
 
 footer {
-    font-size: 14px;
+    padding-block: var(--spacing-small);
+    text-align: center;
+    font-size: 0.875rem; /* 14px */
+    color: var(--text-secondary);
     position: fixed;
     bottom: 0;
     width: 100%;
-    background-color: #333;
-    color: #fff;
-    text-align: center;
-    padding: 5px 0;
 }
 
-aside{
-    background-color: #e0e0e0;
-    /* světle šedé pozadí pro sekci zkušeností */
-    padding: 15px;
-    margin-right: 20px;
-    border-radius: 5px;
-    /* zaoblení rohů */
-    float: left;
+/* NAVIGATION */
+nav {
+    background-color: var(--primary-color);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border-radius: var(--radius-medium);
 }
 
-.education-card {
-    background-color: #f4f4f4;
-    /* světle šedé pozadí pro sekci vzdělání */
-    padding: 0px;
-    margin-top: 20px;
-    border-radius: 5px;
-    /* zaoblení rohů */
+ul {
+    list-style: none;
     display: flex;
-    /* umožní rozložení na 2 sloupce */
-    gap: 20px;
+    gap: var(--spacing-medium);
 }
 
-.education-details {
-    padding: 10px;
-    /* přidá padding uvnitř detailů vzdělání */
-    flex: 1;
-    background-color: #e0e0e0;
-    border-radius: 5px;
+ul li a {
+    text-decoration: none;
+    text-transform: bold;
+    color: var(--pimary-menu-color);
+    transition: color 0.3s ease;
+    padding: var(--spacing-small);
+    display: inline-block;
 }
-.education-description {
-    flex: 2;
+
+ul li a:hover {
+    background-color: var(--primary-hover-color);
+    padding: var(--spacing-small);
+    border-radius: var(--radius-medium);
 }

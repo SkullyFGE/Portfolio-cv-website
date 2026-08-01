@@ -1,80 +1,118 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="en">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="css/styles.css">
-        <title>LPDEV - Ladislav Podivínský</title>
-        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LADISLAV PODIVÍNSKÝ</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
 
-    <body>
-        <header class="hero"> <!-- Výrazný úvodní banner -->
-            <h1>LPDEV - Ladislav Podivínský</h1>
-            <nav>
-                <ul>
-                    <li><a href="#about">O mně</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Kontakt</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-            <section class="about" id="about">
-                <h2>O mně</h2>
-                <p>Ahoj! Jsem Ladislav Podivínský, vývojář webových aplikací a
-                    nadšenec do technologií. Mám zkušenosti s
-                    vývojem webových stránek, mobilních aplikací a různých
-                    softwarových projektů. Rád se učím nové
-                    technologie a neustále se snažím zlepšovat své
-                    dovednosti.</p>
-            </section>
+<body>
+    <!-- NAVIGATION HEADER -->
+    <header>
+        <!-- NAVIGATION MENU -->
+    <nav>
+        <div class="navigation-menu" id="navigation-menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#work-experience">Work Experience</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </div>
+    </nav>
+        <!-- MENU WITH NAME AND TITLE & PHOTO BACKGROUND -->
+        <div class="menu">
+        <h1>Ladislav Podivínský</h1>
+        <h2>Web Developer and Police Officer</h2>
+        </div>
+        <!-- MINI ICONS FOR SOCIAL MEDIA -->
+        <div class="mini-icons">
+            <a href="https://github.com/yourusername" target="_blank"><img src="images/github-icon.png" alt="GitHub"></a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank"><img src="images/linkedin-icon.png" alt="LinkedIn"></a>
+        </div>
+    </header>
+    
 
-            <section class="education" id="education">
-                <h2>Vzdělání</h2>
-                <div class="education-card">
-                <div class="education-details">
-                    <p><strong>VOŠ a SPŠE Olomouc</strong></p>
-                    <p>Vyšší odborná škola a střední odborná škola
-                        elektrotechnická, Božetěchova | 2021 – 2024</p>
-                    <p><strong>Obor:</strong> Informační technologie,
-                        aplikace výpočetní techniky</p>
-                    <p><strong>Diplom:</strong> Diplomovaný specialista -
-                        DiS.</p>
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home" class="home-class">
+            <div class="container">
+                <h2>Home</h2>
+                <p>Welcome to my website!</p>
+            </div>
+        </section>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-class">
+            <div class="container">
+                <h2>About Me</h2>
+                <p>Hello! I am Ladislav Podivínský, a web developer and police officer. I have experience in web
+                    development, mobile applications, and various software projects. I enjoy learning new technologies and
+                    continuously improving my skills.</p>
+            </div>
+        </section>
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="education-class">
+            <div class="container">
+                <h2>Education</h2>
+                <p>I studied Information Technology at VOŠ a SPŠE Olomouc, where I gained knowledge in programming,
+                    algorithms, and software engineering. During my studies, I participated in various projects and
+                    competitions that helped me develop my practical skills.</p>
+            </div>
+        </section>
+        <!-- WORK EXPERIENCE SECTION -->
+        <section id="work-experience" class="work-experience-class">
+            <div class="container">
+                <h2>Work Experience</h2>
+                <p>I currently work as a police officer for the Police of the Czech Republic. I have experience in security
+                    operations, reconnaissance, and collaboration with other authorities. I approach my duties with
+                    professionalism and adhere to all standards.</p>
+            </div>
+        </section>
+        <!-- PORTFOLIO SECTION -->
+        <section id="portfolio" class="portfolio-class">
+            <div class="container">
+            <h2>Portfolio</h2>
+            <p>Here are some of my recent projects:</p>
+            <!-- PORTFOLIO GRID (used for displaying portfolio items)-->
+            <div class="portfolio-grid">
+                
+                <!-- INDIVIDUAL PORTFOLIO ITEMS -->
+                <div class="portfolio-item">
+                    <h3>Project 1</h3>
+                    <p>Description of Project 1.</p>
                 </div>
-                <div class="education-description">
-                    <p>Studoval jsem Informační technologie na VOŠ a SPŠE Olomouc,
-                        kde jsem získal znalosti v oblasti programování, algoritmů a
-                        softwarového inženýrství. Během studia jsem se
-                        účastnil různých projektů a soutěží, které
-                        mi pomohly rozvinout mé praktické dovednosti.</p>
+                <div class="portfolio-item">
+                    <h3>Project 2</h3>
+                    <p>Description of Project 2.</p>
                 </div>
+                <div class="portfolio-item">
+                    <h3>Project 3</h3>
+                    <p>Description of Project 3.</p>
                 </div>
-            </section>
 
-                    <section class="portfolio" id="portfolio">
-                        <h2>Portfolio</h2>
-                        <p>V mém portfoliu najdete různé projekty, na kterých
-                            jsem
-                            pracoval. Od jednoduchých webových stránek až po
-                            komplexní aplikace. Každý projekt je pro mě
-                            příležitostí k
-                            učení a zlepšování mých schopností.</p>
-                    </section>
-                    <section class="contact" id="contact">
-                        <h2>Kontakt</h2>
-                        <p>Pokud máte zájem o spolupráci nebo chcete více
-                            informací,
-                            neváhejte mě kontaktovat prostřednictvím
-                            e-mailu nebo sociálních sítí.</p>
-                    </section>
-                </main>
+            </div>
+            </div>
+        </section>
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-class">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>You can reach me at:</p>
+            <ul>
+                <li>Email: example@email.com</li>
+                <li>Phone: +420 123 456 789</li>
+            </ul>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Ladislav Podivínský. All rights reserved.</p>
+    </footer>
+</body>
 
-                <footer>
-                    <p>&copy; 2026 Ladislav Podivínský. Všechna práva vyhrazena.
-                        Vytvořeno pomocí HTML, CSS a JavaScriptu.</p>
-                </footer>
-            </body>
-
-        </html>
+</html>
