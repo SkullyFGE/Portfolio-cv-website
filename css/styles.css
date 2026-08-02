@@ -12,6 +12,7 @@
 
     --text: #1c1a1a;    
     --text-secondary: #232425;
+    --text-hero: #f8fafc;
 
     /* FONT FAMILY */
     --font-family-main: "google-sans", sans-serif, system-ui, -apple-system;
@@ -37,7 +38,6 @@ body {
     background-color: var(--background-color);
     color: var(--text);
     line-height: 1.6;
-    padding: var(--spacing-medium);
 }
 
 img {
@@ -55,7 +55,12 @@ img {
 
 /* LAYOUT */
 header {
-    padding-block: var(--spacing-large);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: var(--spacing-medium);
 }
 
 main {
@@ -67,7 +72,7 @@ footer {
     text-align: center;
     font-size: 0.875rem; /* 14px */
     color: var(--text-secondary);
-    position: fixed;
+    position: fixed bottom;
     bottom: 0;
     width: 100%;
 }
@@ -77,6 +82,9 @@ nav {
     background-color: var(--primary-color);
     padding: var(--spacing-small) var(--spacing-medium);
     border-radius: var(--radius-medium);
+    margin: 0px auto;
+    overflow: hidden;
+    text-align: right;
 }
 
 ul {
@@ -89,9 +97,10 @@ ul li a {
     text-decoration: none;
     font-weight: bold;
     color: var(--primary-menu-color);
-    transition: color 0.3s ease;
+    transition: color 0.3s ease, background-color 0.3s ease, border-radius 0.3s ease;
     padding: var(--spacing-small);
     display: inline-block;
+    border-radius: var(--radius-medium);
 }
 
 ul li a:hover {
@@ -103,7 +112,6 @@ ul li a:hover {
 /* MINI ICONS FOR SOCIAL MEDIA */
 .mini-icons-grid {
     display: flex;
-    gap: var(--spacing-small);
     justify-content: flex-start;
     align-items: center;
 }
@@ -131,4 +139,21 @@ ul li a:hover {
 
 .mini-icons a:hover svg {
     transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero-class {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--text);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: var(--spacing-medium);
 }
