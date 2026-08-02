@@ -3,12 +3,14 @@
     /* COLORS */
     --primary-color: #2563eb;
 
-    --pimary-menu-color: #f8fafc;
+    --primary-menu-color: #f8fafc;
     --primary-hover-color: #163a9e;
+
+    --primary-icon-color: #1c1a1a;
 
     --background-color: #f8fafc;
 
-    --text: #1c1a1a;
+    --text: #1c1a1a;    
     --text-secondary: #232425;
 
     /* FONT FAMILY */
@@ -85,8 +87,8 @@ ul {
 
 ul li a {
     text-decoration: none;
-    text-transform: bold;
-    color: var(--pimary-menu-color);
+    font-weight: bold;
+    color: var(--primary-menu-color);
     transition: color 0.3s ease;
     padding: var(--spacing-small);
     display: inline-block;
@@ -96,4 +98,37 @@ ul li a:hover {
     background-color: var(--primary-hover-color);
     padding: var(--spacing-small);
     border-radius: var(--radius-medium);
+}
+
+/* MINI ICONS FOR SOCIAL MEDIA */
+.mini-icons-grid {
+    display: flex;
+    gap: var(--spacing-small);
+    justify-content: flex-start;
+    align-items: center;
+}
+.mini-icons {
+    display: flex;
+    gap: var(--spacing-small);
+    justify-content: flex-start;
+    align-items: center;
+    color: var(--primary-icon-color);
+}
+
+.mini-icons a {
+    color: var(--primary-icon-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, color 0.3s ease;
+    width: 44px; /* Set a fixed width for the icons */
+    height: 44px; /* Set a fixed height for the icons */
+}
+
+.mini-icons a:hover {
+    color: var(--primary-color);
+}
+
+.mini-icons a:hover svg {
+    transform: scale(1.1);
 }
