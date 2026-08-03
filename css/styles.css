@@ -60,7 +60,7 @@ header {
     left: 0;
     width: 100%;
     z-index: 1000;
-    padding: var(--spacing-medium);
+    padding: 0;
 }
 
 main {
@@ -81,7 +81,7 @@ footer {
 nav {
     background-color: var(--primary-color);
     padding: var(--spacing-small) var(--spacing-medium);
-    border-radius: var(--radius-medium);
+    border-radius: 0;
     margin: 0px auto;
     overflow: hidden;
     text-align: right;
@@ -144,16 +144,32 @@ ul li a:hover {
 /* HERO SECTION */
 .hero-class {
     position: relative;
-    height: 100vh;
+    min-height: 100vh; /* Full viewport height */
+    width: 100%; /* Full width */
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
     color: var(--text);
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(37, 100, 235, 0.192),
+        rgba(94, 139, 246, 0.85)
+    ),
+    url('../images/hero/hero3.webp') no-repeat center center;
+
+
+    background-size: cover;
+    background-position: center;
 }
 
 .hero-content {
     position: relative;
     z-index: 2;
     padding: var(--spacing-medium);
+    background-color: var(--primary-menu-color);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-medium);
 }
